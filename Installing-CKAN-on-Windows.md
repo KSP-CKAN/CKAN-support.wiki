@@ -1,7 +1,5 @@
-**Windows XP is not supported. Windows XP users should look at [this unofficial guide](https://github.com/KSP-CKAN/CKAN-support/wiki/Installing-CKAN-on-Windows-XP-%28Unsupported%29) instead.**
+## We've moved!
 
-* Download the latest CKAN version from [the releases page](http://ksp-ckan.org/releases)
+    The CKAN wiki is returning to its original home.
 
-* Run ckan.exe
-
-Note: ckan.exe prefers being on the same hard drive (or partion) as your KSP install.
+    You can find this page at it's new location at: https://github.com/KSP-CKAN/CKAN/wiki/Installing-CKAN-on-Windows
