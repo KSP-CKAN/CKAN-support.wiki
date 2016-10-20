@@ -1,5 +1,5 @@
 ## We've moved!
 
-The CKAN wiki is returning to its original home.
+For the Kerbal Space Program mod manager called CKAN head to https://github.com/KSP-CKAN/CKAN
 
-You can find this page at it's new location at: https://github.com/KSP-CKAN/CKAN/wiki/FAQ
+For the Open Data portal software called CKAN head to https://github.com/ckan/ckan
